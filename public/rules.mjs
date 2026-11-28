@@ -1,17 +1,17 @@
 export const TIERS = {
-  plankton: { name: 'Red Bloon', score: 10, emoji: '🎈', color: '#ee2020', blurb: 'You can do better than that!' },
-  tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'bruh' },
-  schooler: { name: 'Yellow Bloon', score: 30, emoji: '🟡', color: '#ffcc00', blurb: 'You did okay I guess...' },
-  rare: { name: 'Ceramic', score: 60, emoji: '🏺', color: '#ff5252', blurb: 'Tough one. Good job.' },
-  deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#9d7bff', blurb: 'True obscurity. Few go this deep.' },
-  krillion: { name: 'One in a Krillion', score: 100, emoji: '🌟', color: '#ffd166', blurb: 'The designated gem. Trench floor.' },
+  plankton: { name: 'Red Bloon', score: 10, emoji: '🎈', color: '#ee2020', blurb: 'You can do better than that!!' },
+  tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'everyone thought of this lol' },
+  schooler: { name: 'Yellow Bloon', score: 30, emoji: '🟡', color: '#ffcc00', blurb: 'You did okay...' },
+  rare: { name: 'Ceramic', score: 60, emoji: '🏺', color: '#995500', blurb: 'Tough one. Good job.' },
+  deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#9d7bff', blurb: 'Incredible mind!' },
+  krillion: { name: 'One in a Bloonion', score: 100, emoji: '🌟', color: '#ffd166', blurb: 'Bloonionaire!' },
 };
 export const BANDS = [
-  { min: 0, max: 150, tier: 'plankton', name: 'Plankton', text: 'Plenty of ocean left down there.' },
-  { min: 151, max: 250, tier: 'schooler', name: 'Schooler', text: 'Swimming with the school.' },
-  { min: 251, max: 350, tier: 'rare', name: 'Rare', text: 'Below the thermocline. Nice.' },
-  { min: 351, max: 449, tier: 'deepcut', name: 'Deep cut', text: 'Seriously deep dive.' },
-  { min: 450, max: 700, tier: 'krillion', name: 'One in a krillion', text: 'Trench dweller. Absurd.' },
+  { min: 0, max: 150, tier: 'plankton', name: 'Red Bloon', text: 'Hmm...' },
+  { min: 151, max: 250, tier: 'schooler', name: 'Yellow Bloon', text: 'Not amazing.' },
+  { min: 251, max: 350, tier: 'rare', name: 'Ceramic', text: 'Above average.' },
+  { min: 351, max: 449, tier: 'deepcut', name: 'MOAB', text: 'You are good at this.' },
+  { min: 450, max: 700, tier: 'krillion', name: 'One in a Bloonion', text: 'Goated!!' },
 ];
 export const ROUND_MS = 25000;
 export const PREVIEW_MS = 3000;
@@ -52,5 +52,5 @@ export function matchAnswer(input, answers) {
 }
 export function shareText(day, results) {
   const score = results.reduce((s, r) => s + r.score, 0);
-  return `OpenKrillion #${day} 🦐\n${score}/700 · ${score * 10}m\n${results.map(r => TIERS[r.tier]?.emoji || '⬛').join('')}\nhttps://openkrillion.com`;
+  return `Bloonion #${day} 🎈\n${score}/700 · ${score * 10}m\n${results.map(r => TIERS[r.tier]?.emoji || '⬛')`;
 }

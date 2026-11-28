@@ -1,23 +1,21 @@
-# OpenKrillion 🦐
+# Bloonion 🎈
 
-An independent, open-source daily rare-answer trivia game. Play at **[openkrillion.com](https://openkrillion.com)**.
-
-Seven prompts, 25 seconds each. Familiar answers float; rare answers descend. This release includes the home scene, all seven rounds, answer correction and rejection, six rarity tiers, animated descent, synthesized audio, surfacing, results, answer review, sharing, practice, settings, dive buddies, and a browser logbook.
-
-**Source:** [openkrillion.com-service](https://github.com/VulcanEon/openkrillion.com-service). Application code and original procedural assets are MIT licensed. This project is independent of, and not affiliated with, [krillion.io](https://krillion.io). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the separate treatment of reference data, fonts, and provider icons.
+OpenKrillion fork.
 
 ## Run locally
 
 Use Node.js 24 or newer and npm. No cloud account, API key, AI model, or production database is needed for the sample game.
 
 ```sh
-git clone https://github.com/VulcanEon/openkrillion.com-service.git
+git clone https://github.com/gengarknows-shell/bloonion.git
 cd openkrillion.com-service
 npm ci
 npm run build
 npm run db:local
 npm run dev
 ```
+
+All the rest of this text is unchanged
 
 Open `http://localhost:3051`. Wrangler runs a local Worker, SQLite-backed D1, and local R2 emulation. Their data stays in the ignored `.wrangler/` folder. The zero database identifier in `wrangler.jsonc` is deliberately a placeholder; local development works with it.
 

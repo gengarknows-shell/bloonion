@@ -3,8 +3,8 @@ export const TIERS = {
   tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'everyone thought of this lol' },
   schooler: { name: 'Yellow Bloon', score: 30, emoji: '🟡', color: '#ffcc00', blurb: 'You did okay...' },
   rare: { name: 'Ceramic', score: 60, emoji: '🏺', color: '#995500', blurb: 'Tough one. Good job.' },
-  deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#9d7bff', blurb: 'Incredible mind!' },
-  krillion: { name: 'One in a Bloonion', score: 100, emoji: '🌟', color: '#ffd166', blurb: 'Bloonionaire!' },
+  deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#0088dd', blurb: 'Incredible mind!' },
+  krillion: { name: 'One in a Bloonion', score: 100, emoji: '🌟', color: '#9900dd', blurb: 'Bloonionaire!' },
 };
 export const BANDS = [
   { min: 0, max: 150, tier: 'plankton', name: 'Red Bloon', text: 'Hmm...' },

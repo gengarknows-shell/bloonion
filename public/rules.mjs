@@ -1,9 +1,9 @@
 export const TIERS = {
-  plankton: { name: 'Plankton', score: 10, emoji: '🫧', color: '#8fa3c4', blurb: 'The answer everyone blurts out.' },
-  tooclever: { name: 'Too Clever', score: 15, emoji: '🤡', color: '#ff9f43', blurb: 'The obscure answer the whole school thought of.' },
-  schooler: { name: 'Schooler', score: 30, emoji: '🐟', color: '#4de3ff', blurb: 'Solid — swims with the school.' },
-  rare: { name: 'Rare', score: 60, emoji: '🦑', color: '#ff5252', blurb: 'An uncommon answer. Nice pull.' },
-  deepcut: { name: 'Deep Cut', score: 85, emoji: '🏮', color: '#9d7bff', blurb: 'True obscurity. Few go this deep.' },
+  plankton: { name: 'Red Bloon', score: 10, emoji: '🎈', color: '#ee2020', blurb: 'You can do better than that!' },
+  tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'bruh' },
+  schooler: { name: 'Yellow Bloon', score: 30, emoji: '🟡', color: '#ffcc00', blurb: 'You did okay I guess...' },
+  rare: { name: 'Ceramic', score: 60, emoji: '🏺', color: '#ff5252', blurb: 'Tough one. Good job.' },
+  deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#9d7bff', blurb: 'True obscurity. Few go this deep.' },
   krillion: { name: 'One in a Krillion', score: 100, emoji: '🌟', color: '#ffd166', blurb: 'The designated gem. Trench floor.' },
 };
 export const BANDS = [

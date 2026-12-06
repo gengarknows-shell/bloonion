@@ -8,7 +8,7 @@ Use Node.js 24 or newer and npm. No cloud account, API key, AI model, or product
 
 ```sh
 git clone https://github.com/gengarknows-shell/bloonion.git
-cd openkrillion.com-service
+cd bloonion
 npm ci
 npm run build
 npm run db:local

@@ -1,14 +1,14 @@
 export const TIERS = {
   plankton: { name: 'Red Bloon', score: 10, emoji: '🎈', color: '#ee2020', blurb: 'You can do better than that!!' },
   tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'everyone thought of this lol' },
-  schooler: { name: 'Yellow Bloon', score: 30, emoji: '🟡', color: '#ffcc00', blurb: 'You did okay...' },
+  schooler: { name: 'Green Bloon', score: 30, emoji: '🟡', color: '#00cc00', blurb: 'You did okay...' },
   rare: { name: 'Ceramic', score: 60, emoji: '🏺', color: '#995500', blurb: 'Tough one. Good job.' },
   deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#0088dd', blurb: 'Incredible mind!' },
   krillion: { name: 'One in a Bloonion', score: 100, emoji: '🌟', color: '#9900dd', blurb: 'Bloonionaire!' },
 };
 export const BANDS = [
   { min: 0, max: 150, tier: 'plankton', name: 'Red Bloon', text: 'Hmm...' },
-  { min: 151, max: 250, tier: 'schooler', name: 'Yellow Bloon', text: 'Not amazing.' },
+  { min: 151, max: 250, tier: 'schooler', name: 'Green Bloon', text: 'Not amazing.' },
   { min: 251, max: 350, tier: 'rare', name: 'Ceramic', text: 'Above average.' },
   { min: 351, max: 449, tier: 'deepcut', name: 'MOAB', text: 'You are good at this.' },
   { min: 450, max: 700, tier: 'krillion', name: 'One in a Bloonion', text: 'Goated!!' },

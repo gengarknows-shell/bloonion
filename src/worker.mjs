@@ -42,7 +42,7 @@ if (authored) {
   return puzzle;
   }
 }
-  }
+  
   return { ...DEMO, date, dayNumber: Math.floor((Date.parse(date) - Date.parse('2026-07-16')) / 86400000) + 1, sample: true };
 }
 async function saveSample(env, puzzle) {

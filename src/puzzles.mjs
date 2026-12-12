@@ -74,4 +74,18 @@
 // SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS 
 // SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS SPOILERS 
 
-// bruh i cant code 
+const ans = (answer, tier, aliases = []) => ({ answer, tier, aliases });
+export const PUZZLES = {
+  '2026-12-12': {
+    dayNumber: 0,
+    prompts: [
+      { id: 'p1', text:'Name the rarity brotato chip', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion'])
+        id: 'p2', text:'I hope this runs well', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion'])
+        id: 'p3', text:'kbye', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion'])
+        id: 'p4', text:'kbye', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion'])
+        id: 'p5', text:'kbye', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion'])
+        id: 'p6', text:'kbye', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion'])
+        id: 'p7', text:'kbye', [ans('Red Bloon', 'plankton', ['red', 'plankton']), ans('bruh', 'tooclever', ['too clever', 'bro']),  ans('Green Bloon', 'schooler', ['green', 'schooler']), ans('Ceramic', 'rare', ['rare', 'ceramic bloon']), ans('MOAB', 'deepcut', ['deep cut', 'mother of all bloons', 'massive ornary air blimp']), ans('Bloonion', 'krillion', ['krillion']) } 
+    ], 
+  }, 
+};

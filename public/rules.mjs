@@ -1,7 +1,7 @@
 export const TIERS = {
   plankton: { name: 'Red Bloon', score: 10, emoji: '🎈', color: '#ee2020', blurb: 'You can do better than that!!' },
-  tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'everyone thought of this lol' },
-  schooler: { name: 'Green Bloon', score: 30, emoji: '🟡', color: '#00cc00', blurb: 'You did okay...' },
+  tooclever: { name: 'bro', score: 15, emoji: '💀', color: '#777777', blurb: 'idek what to say' },
+  schooler: { name: 'Green Bloon', score: 30, emoji: '🟢', color: '#00cc00', blurb: 'You did okay...' },
   rare: { name: 'Ceramic', score: 60, emoji: '🏺', color: '#995500', blurb: 'Tough one. Good job.' },
   deepcut: { name: 'MOAB', score: 85, emoji: '🥏', color: '#0088dd', blurb: 'Incredible mind!' },
   krillion: { name: 'One in a Bloonion', score: 100, emoji: '🌟', color: '#9900dd', blurb: 'Bloonionaire!' },

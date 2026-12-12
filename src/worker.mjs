@@ -35,14 +35,27 @@ export async function syncPuzzle(env, date = etDate()) {
   return puzzle;
 }
 async function puzzleFor(env, date) {
-const authored = PUZZLES[date];
-if (authored) {
-  const puzzle = { ...authored, date, source: 'Local puzzle bank' };
-  cache.set(date, puzzle);
-  return puzzle;
+  const authored = PUZZLES[date];
+  if (authored) {
+    const puzzle = { ...authored, date, source: 'Local puzzle bank' };
+    cache.set(date, puzzle);
+    return puzzle;
   }
-}
-  
+
+  if (cache.has(date)) return cache.get(date);
+  const row = await env.DB.prepare('SELECT content FROM puzzles WHERE date=?').bind(date).first();
+  if (row) {
+    const puzzle = JSON.parse(row.content);
+    cache.set(date, puzzle);
+    return puzzle;
+  }
+  if (env.REFERENCE_SYNC === 'true' && date === etDate()) {
+    try {
+      return await syncPuzzle(env, date);
+    } catch (e) {
+      console.warn('Puzzle synchronization failed:', e.message);
+    }
+  }
   return { ...DEMO, date, dayNumber: Math.floor((Date.parse(date) - Date.parse('2026-07-16')) / 86400000) + 1, sample: true };
 }
 async function saveSample(env, puzzle) {
